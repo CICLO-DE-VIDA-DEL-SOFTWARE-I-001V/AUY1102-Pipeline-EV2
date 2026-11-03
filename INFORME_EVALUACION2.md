@@ -20,7 +20,7 @@
 
 ## 2. PARTE 1: ANÁLISIS DE CÓDIGO MEDIANTE PRUEBAS UNITARIAS (ISIDRO BENÍTEZ)
 
-### 2.1 Marco Conceptual y Análisis Teórico (Indicador IE3.1.1 - 50%)
+### 2.1 Marco Conceptual y Análisis Teórico
 Para responder a los objetivos de modernización de *Integration Solutions*, se analizan los conceptos fundamentales de aseguramiento de calidad y su contribución directa al producto de software:
 
 1. **Pruebas Unitarias (Unit Testing):**
@@ -101,7 +101,7 @@ Time:        6.438 s
 
 ## 3. PARTE 2: ANÁLISIS DE SEGURIDAD DE CÓDIGO ESTÁTICO (RAFAEL HENECHE)
 
-### 3.1 Evaluación de Herramientas y Ciclo de Vida (Indicador IE3.2.1 - 50%)
+### 3.1 Evaluación de Herramientas y Ciclo de Vida
 Rafael Heneche evaluó técnica y operativamente el ecosistema de herramientas implementado para respaldar la migración de *Integration Solutions* a GitHub:
 
 ```text
